@@ -1,0 +1,265 @@
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 240px;
+    background: #172554;
+    color: white;
+    padding: 25px 20px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    font-size: 21px;
+    margin-bottom: 35px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 14px 12px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.sidebar li:hover {
+    background: #334a80;
+}
+
+/* Main content */
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+/* Header */
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #64748b;
+}
+
+/* Statistics cards */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.stat-card h3 {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.stat-card h1 {
+    font-size: 32px;
+    margin-top: 15px;
+    color: #172554;
+}
+
+@media (max-width: 800px) {
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Document Search */
+
+.document-search {
+    margin-top: 35px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.document-search input {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.document-search li {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.document-upload {
+    margin-top: 30px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.document-upload form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+}
+
+.document-upload input,
+.document-upload select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.document-upload button {
+    padding: 12px;
+    background: #172554;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sidebar li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 12px;
+    border-radius: 6px;
+}
+
+.sidebar li a:hover,
+.sidebar li a.active {
+    background: #334a80;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+    min-height: 100vh;
+    background: #172554;
+    padding: 25px 20px;
+    color: white;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 12px;
+}
+
+.sidebar li a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.sidebar li a:hover,
+.sidebar li a.active {
+    background: #334a80;
+}
+
+.sidebar li a svg {
+    flex-shrink: 0;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.stat-card {
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid transparent;
+    transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-card-icon {
+    margin-bottom: 18px;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.stat-card h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+/* Blue card */
+.stat-card.blue {
+    background: #DBEAFE;
+    color: #1D4ED8;
+    border-color: #BFDBFE;
+}
+
+/* Green card */
+.stat-card.green {
+    background: #D1FAE5;
+    color: #047857;
+    border-color: #A7F3D0;
+}
+
+/* Orange card */
+.stat-card.orange {
+    background: #FEF3C7;
+    color: #B45309;
+    border-color: #FDE68A;
+}

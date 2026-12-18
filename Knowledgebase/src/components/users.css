@@ -1,0 +1,416 @@
+
+.users-page {
+    padding: 32px;
+    color: #1e293b;
+    min-height: 100%;
+    background: #f8fafc;
+}
+
+/* Page Header */
+.users-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.users-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.users-header p,
+.users-toolbar p {
+    color: #64748b;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Add User Button */
+.add-user-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #3155a6;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.add-user-btn:hover {
+    background: #24458f;
+}
+
+/* Summary Card */
+.users-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    width: 230px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.summary-icon {
+    background: #eaf0ff;
+    color: #3155a6;
+    padding: 13px;
+    border-radius: 10px;
+}
+
+.users-summary p {
+    color: #64748b;
+    margin: 0 0 5px;
+    font-size: 13px;
+}
+
+.users-summary h2 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/* Users Table Card */
+.users-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+/* Toolbar */
+.users-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    gap: 16px;
+}
+
+.users-toolbar h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    font-weight: 650;
+}
+
+/* Search */
+.users-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: #64748b;
+    width: 260px;
+    background: white;
+}
+
+.users-search:focus-within {
+    border-color: #3155a6;
+    box-shadow: 0 0 0 3px rgba(49, 85, 166, 0.1);
+}
+
+.users-search input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    background: transparent;
+}
+
+/* Table */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.users-table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 16px 22px;
+    white-space: nowrap;
+}
+
+.users-table td {
+    padding: 16px 22px;
+    border-top: 1px solid #f1f5f9;
+    font-size: 14px;
+    color: #475569;
+}
+
+.users-table tbody tr {
+    transition: background 0.2s;
+}
+
+.users-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* User Name and Avatar */
+.user-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-name-cell strong {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    background: #eaf0ff;
+    color: #3155a6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+/* Role Badges */
+.role-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #eaf0ff;
+    color: #3155a6;
+}
+
+.role-badge.admin {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.role-badge.hr {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.role-badge.finance {
+    background: #f3e8ff;
+    color: #7e22ce;
+}
+
+.role-badge.it {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+/* Action Buttons */
+.user-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.user-actions button {
+    border: 1px solid #e2e8f0;
+    background: white;
+    padding: 7px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.user-actions button:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+/* Loading, Error and Empty States */
+.empty-users,
+.users-message,
+.users-error {
+    text-align: center;
+    padding: 30px !important;
+    color: #64748b;
+}
+
+.users-error {
+    color: #dc2626;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .users-page {
+        padding: 18px;
+    }
+
+    .users-header,
+    .users-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .users-search {
+        width: auto;
+        align-self: stretch;
+    }
+
+    .users-summary {
+        width: auto;
+    }
+}
+
+/* Add/Edit User Modal */
+
+.user-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15, 23, 42, 0.55);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.user-modal {
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.user-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.user-modal-header h2 {
+    font-size: 23px;
+    color: #1e293b;
+    margin: 0 0 7px;
+}
+
+.user-modal-header p {
+    color: #64748b;
+    margin: 0;
+    font-size: 14px;
+}
+
+.modal-close-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: #f1f5f9;
+    border-radius: 7px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 19px;
+}
+
+.user-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.user-form-group input,
+.user-form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+
+    border: 1px solid #dbe1e8;
+    border-radius: 8px;
+
+    font-size: 14px;
+    outline: none;
+}
+
+.user-form-group input:focus,
+.user-form-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.user-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.user-cancel-btn,
+.user-save-btn {
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.user-cancel-btn {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+}
+
+.user-save-btn {
+    background: #2563eb;
+    border: 1px solid #2563eb;
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-save-btn:hover {
+    background: #1d4ed8;
+}
+
+.user-save-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
